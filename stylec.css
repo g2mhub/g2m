@@ -278,6 +278,10 @@
       --d: .52s;
     }
 
+    .reveal-delay-60 {
+      --d: .6s;
+    }
+
     .lktree-link-icon-whatsapp {
       color: var(--wa);
       border-color: rgba(37, 211, 102, .3);
